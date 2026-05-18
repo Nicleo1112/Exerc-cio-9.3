@@ -22,8 +22,3 @@ Startup command recomendado:
 ```bash
 gunicorn --bind=0.0.0.0 --timeout 600 app:app
 ```
-
-## Entregáveis
-
-- Link do repositório GitHub:
-- Link da aplicação online:
