@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello_world():
-    return "<h1>Hello World - Flask na Azure!</h1><p>Aplicação publicada com CI/CD pelo GitHub Actions.</p>"
+    return "<h1>Hello World!</h1><p>Aplicação publicada com CI/CD pelo GitHub Actions.</p>"
 
 @app.route("/health")
 def health():
